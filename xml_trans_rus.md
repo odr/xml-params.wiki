@@ -41,7 +41,7 @@ processParams :: (Monad m) => ParamsEnv -> ParamsState -> Conduit Event m [Event
     <tr><td>a2</td><td>b2</td><td>c1</td><td>d1</td></tr>
     <tr><td>a2</td><td>b2</td><td>c2</td><td>d2</td></tr>
 </table>
-Если параметры имеют одинаковый набор имен, то их можно складывать:  
+Если параметры имеют одинаковый набор имен, то их можно складывать:    
 ```
 [a, b]  ?  [ [a1, b1] ] + [b,a] ? [ [b2,a2] ]
 ```
